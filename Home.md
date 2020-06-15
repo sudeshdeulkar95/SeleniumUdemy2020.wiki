@@ -1,5 +1,5 @@
 **Welcome to the SeleniumUdemy2020 wiki!**
-**Learnings from the Sessions recorded**
+**Learnings from the Sessions watched and practiced**
 1) ID,Name,ClassName are not always reliable for locating elements as they are given by developers
 2) Alphanumeric characters in ID may change -- Check it by refreshing the page
 3) Xpath and CSS Selector are most widely used locators
